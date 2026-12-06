@@ -1,0 +1,114 @@
+/* ==========================================================================
+   NYAYA AI - Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .chat-layout {
+    grid-template-columns: 240px 1fr;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .section-padding {
+    padding: 64px 0;
+  }
+
+  .hero-section {
+    padding: 64px 0 58px;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-visual-wrap {
+    margin-top: 38px;
+  }
+
+  /* Sidebar collapses into mobile drawer */
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .app-sidebar {
+    position: fixed;
+    top: 66px;
+    left: -290px;
+    bottom: 0;
+    width: 270px;
+    z-index: 1045;
+    transition: left 0.28s ease;
+    overflow-y: auto;
+  }
+
+  .app-sidebar.open {
+    left: 0;
+    box-shadow: 12px 0 36px rgba(0, 0, 0, 0.65);
+  }
+
+  .sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 15, 0.68);
+    z-index: 1040;
+  }
+
+  .sidebar-backdrop.show {
+    display: block;
+  }
+
+  .app-main {
+    padding: 22px 18px;
+  }
+
+  .chat-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .chat-history-panel {
+    max-height: 230px;
+  }
+
+  .chat-main-panel {
+    min-height: 520px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .nyaya-brand-title {
+    font-size: 1.08rem;
+  }
+
+  .nyaya-brand-sub {
+    font-size: 0.58rem;
+  }
+
+  .auth-card {
+    padding: 24px 18px;
+  }
+
+  .nyaya-card {
+    padding: 22px 18px;
+  }
+
+  .chat-bubble {
+    max-width: 92%;
+  }
+
+  .complaint-preview-box {
+    padding: 18px;
+    font-size: 0.9rem;
+  }
+}

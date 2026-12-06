@@ -1,0 +1,272 @@
+{
+  "info": {
+    "name": "NYAYA AI - Complete REST API Collection",
+    "description": "End-to-end Postman collection for NYAYA AI (Spring Boot port 8080 + Flask AI port 5000).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "aiUrl", "value": "http://localhost:5000" },
+    { "key": "jwt_token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "0. Health Checks",
+      "item": [
+        {
+          "name": "Spring Boot Health",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/health" }
+        },
+        {
+          "name": "Flask AI Health",
+          "request": { "method": "GET", "url": "{{aiUrl}}/health" }
+        }
+      ]
+    },
+    {
+      "name": "1. Authentication",
+      "item": [
+        {
+          "name": "Register Citizen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const json = pm.response.json();",
+                  "if (json.token) pm.collectionVariables.set('jwt_token', json.token);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Aarav Sharma\",\n  \"email\": \"aarav@nyayaai.in\",\n  \"phone\": \"9876543210\",\n  \"password\": \"StrongPass@123\",\n  \"city\": \"Bengaluru\"\n}"
+            },
+            "url": "{{baseUrl}}/api/auth/register"
+          }
+        },
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const json = pm.response.json();",
+                  "if (json.token) pm.collectionVariables.set('jwt_token', json.token);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"aarav@nyayaai.in\",\n  \"password\": \"StrongPass@123\"\n}"
+            },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Current Session (/me)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/auth/me"
+          }
+        },
+        {
+          "name": "Logout (Invalidate JWT)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. User Profile & Activity",
+      "item": [
+        {
+          "name": "Get Profile",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/users/profile"
+          }
+        },
+        {
+          "name": "Update Profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Aarav K. Sharma\",\n  \"phone\": \"+91 9876543210\",\n  \"city\": \"Pune, Maharashtra\"\n}"
+            },
+            "url": "{{baseUrl}}/api/users/profile"
+          }
+        },
+        {
+          "name": "Get User Activity",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/users/activity"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. AI Legal Assistant",
+      "item": [
+        {
+          "name": "Send Legal Question",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"How do I report an online UPI scam in India?\"\n}"
+            },
+            "url": "{{baseUrl}}/api/chat/message"
+          }
+        },
+        {
+          "name": "Get Chat History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/chat/history"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Smart Document Analyzer",
+      "item": [
+        {
+          "name": "Analyze PDF",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "body": {
+              "mode": "formdata",
+              "formdata": [{ "key": "file", "type": "file", "src": "" }]
+            },
+            "url": "{{baseUrl}}/api/documents/analyze"
+          }
+        },
+        {
+          "name": "Get Document History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/documents/history"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Legal Rights Awareness (Public)",
+      "item": [
+        {
+          "name": "Get All Verified Rights",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/legal-rights" }
+        },
+        {
+          "name": "Get Cybercrime Awareness",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/legal-rights/cyber" }
+        },
+        {
+          "name": "Search Rights (?q=1930)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/legal-rights/search?q=1930" }
+        }
+      ]
+    },
+    {
+      "name": "6. Complaint Generator & Feedback",
+      "item": [
+        {
+          "name": "Generate Complaint",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"category\": \"consumer\",\n  \"respondentName\": \"ABC Electronics Pvt Ltd\",\n  \"incidentDate\": \"2026-11-18\",\n  \"description\": \"Defective laptop delivered and refund request ignored for 20 days.\",\n  \"reliefSought\": \"Full refund of Rs. 55,000\"\n}"
+            },
+            "url": "{{baseUrl}}/api/complaints/generate"
+          }
+        },
+        {
+          "name": "Get Complaint History",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/complaints/history"
+          }
+        },
+        {
+          "name": "Submit Feedback",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{jwt_token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"rating\": 5,\n  \"category\": \"AI Assistant\",\n  \"comments\": \"Clear statutory explanations.\"\n}"
+            },
+            "url": "{{baseUrl}}/api/feedback"
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Admin Management (ROLE_ADMIN Required)",
+      "item": [
+        {
+          "name": "List All Users",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/admin/users"
+          }
+        },
+        {
+          "name": "Platform Statistics",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/admin/statistics"
+          }
+        },
+        {
+          "name": "Audit Activity Log",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{jwt_token}}" }],
+            "url": "{{baseUrl}}/api/admin/activity"
+          }
+        }
+      ]
+    }
+  ]
+}

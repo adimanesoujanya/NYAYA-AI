@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="nyayaGold" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3D678"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7B1E"/>
+    </linearGradient>
+    <linearGradient id="nyayaNavy" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132342"/>
+      <stop offset="100%" stop-color="#081020"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4L56 13V30C56 44.5 45.8 55.9 32 60C18.2 55.9 8 44.5 8 30V13L32 4Z" fill="url(#nyayaNavy)" stroke="url(#nyayaGold)" stroke-width="2.5"/>
+  <path d="M32 15V46" stroke="url(#nyayaGold)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M23 46H41" stroke="url(#nyayaGold)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M18 22H46" stroke="url(#nyayaGold)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="32" cy="14" r="2.8" fill="#F3D678"/>
+  <path d="M18 22L13 33H23L18 22Z" stroke="url(#nyayaGold)" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M12.5 33C12.5 36.2 15 38.5 18 38.5C21 38.5 23.5 36.2 23.5 33H12.5Z" fill="url(#nyayaGold)"/>
+  <path d="M46 22L41 33H51L46 22Z" stroke="url(#nyayaGold)" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M40.5 33C40.5 36.2 43 38.5 46 38.5C49 38.5 51.5 36.2 51.5 33H40.5Z" fill="url(#nyayaGold)"/>
+  <circle cx="32" cy="29" r="3" fill="#0B162C" stroke="#F3D678" stroke-width="1.6"/>
+</svg>

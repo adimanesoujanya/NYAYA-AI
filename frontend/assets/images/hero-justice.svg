@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <radialGradient id="heroGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#1E3A6E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#081020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="160" y1="80" x2="480" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E08E"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A761D"/>
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#152748" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0C172D" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="320" cy="250" r="230" fill="url(#heroGlow)"/>
+
+  <!-- Subtle AI orbit rings -->
+  <circle cx="320" cy="245" r="185" stroke="#D4AF37" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 8"/>
+  <circle cx="320" cy="245" r="142" stroke="#5D7DB8" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="320" cy="245" r="218" stroke="#5D7DB8" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Network nodes -->
+  <circle cx="135" cy="245" r="4" fill="#F3D678"/>
+  <circle cx="505" cy="245" r="4" fill="#F3D678"/>
+  <circle cx="320" cy="60" r="5" fill="#F3D678"/>
+  <circle cx="195" cy="112" r="3.5" fill="#7CA0DC"/>
+  <circle cx="445" cy="112" r="3.5" fill="#7CA0DC"/>
+
+  <!-- Central Shield Backdrop -->
+  <path d="M320 96L438 140V235C438 320 387 386 320 412C253 386 202 320 202 235V140L320 96Z" fill="url(#cardGlass)" stroke="url(#goldStroke)" stroke-width="2"/>
+  <path d="M320 112L424 151V233C424 309 379 368 320 392C261 368 216 309 216 233V151L320 112Z" stroke="#D4AF37" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Scales of Justice -->
+  <path d="M320 154V332" stroke="url(#goldStroke)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M276 332H364" stroke="url(#goldStroke)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M292 346H348" stroke="url(#goldStroke)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M242 190H398" stroke="url(#goldStroke)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="320" cy="150" r="7" fill="#F7E08E"/>
+
+  <!-- Left Pan -->
+  <path d="M244 192L216 260H272L244 192Z" stroke="url(#goldStroke)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M212 260C212 276 226 288 244 288C262 288 276 276 276 260H212Z" fill="url(#goldStroke)"/>
+
+  <!-- Right Pan -->
+  <path d="M396 192L368 260H424L396 192Z" stroke="url(#goldStroke)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M364 260C364 276 378 288 396 288C414 288 428 276 428 260H364Z" fill="url(#goldStroke)"/>
+
+  <!-- Floating AI Legal Insight Cards -->
+  <rect x="44" y="122" width="164" height="74" rx="12" fill="url(#cardGlass)" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="70" cy="150" r="12" fill="#D4AF37" fill-opacity="0.18" stroke="#D4AF37" stroke-width="1.2"/>
+  <path d="M65 150L69 154L76 146" stroke="#F7E08E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="92" y="140" width="94" height="7" rx="3.5" fill="#F3D678" fill-opacity="0.9"/>
+  <rect x="92" y="155" width="76" height="5" rx="2.5" fill="#9FB2D3" fill-opacity="0.55"/>
+  <rect x="60" y="174" width="126" height="5" rx="2.5" fill="#9FB2D3" fill-opacity="0.35"/>
+
+  <rect x="432" y="294" width="172" height="82" rx="12" fill="url(#cardGlass)" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="450" y="312" width="58" height="16" rx="8" fill="#D4AF37" fill-opacity="0.2" stroke="#D4AF37" stroke-opacity="0.6"/>
+  <rect x="458" y="318" width="42" height="4" rx="2" fill="#F7E08E"/>
+  <rect x="450" y="338" width="132" height="6" rx="3" fill="#E6ECF5" fill-opacity="0.82"/>
+  <rect x="450" y="352" width="104" height="5" rx="2.5" fill="#9FB2D3" fill-opacity="0.55"/>
+
+  <rect x="64" y="348" width="154" height="62" rx="12" fill="url(#cardGlass)" stroke="#5D7DB8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="82" y="366" width="110" height="6" rx="3" fill="#E6ECF5" fill-opacity="0.82"/>
+  <rect x="82" y="380" width="84" height="5" rx="2.5" fill="#D4AF37" fill-opacity="0.78"/>
+</svg>

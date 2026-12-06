@@ -1,0 +1,98 @@
+[
+  {
+    "id": "kb-fundamental-01",
+    "category": "Fundamental Rights",
+    "title": "Right to Equality, Personal Liberty & Arrest Safeguards",
+    "statute": "Constitution of India",
+    "section": "Articles 14, 21 & 22",
+    "keywords": ["fundamental", "rights", "arrest", "liberty", "equality", "detention", "lawyer", "police", "constitution"],
+    "summary": "Article 14 guarantees equality before law. Article 21 protects life and personal liberty, and Article 22 guarantees the right to be informed of grounds of arrest, consult a legal practitioner, and be produced before a magistrate within 24 hours.",
+    "source_url": "https://www.indiacode.nic.in/",
+    "helpline": "NALSA Free Legal Aid: 15100",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-fir-02",
+    "category": "Criminal Procedure",
+    "title": "Registration of First Information Report (FIR) & Zero FIR",
+    "statute": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+    "section": "Section 173",
+    "keywords": ["fir", "police", "complaint", "cognizable", "zero fir", "efir", "station", "refuse"],
+    "summary": "Information relating to a cognizable offence can be given to any police station irrespective of jurisdiction (Zero FIR) or electronically. If a police officer refuses to record an FIR, the aggrieved citizen may send the substance of the information in writing to the Superintendent of Police.",
+    "source_url": "https://www.mha.gov.in/",
+    "helpline": "Police Emergency: 112",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-consumer-03",
+    "category": "Consumer Rights",
+    "title": "Defective Goods, Deficient Services & Refund Redressal",
+    "statute": "Consumer Protection Act, 2019",
+    "section": "Section 2(9) & Section 35",
+    "keywords": ["consumer", "refund", "defective", "product", "ecommerce", "service", "warranty", "commission", "edaakhil"],
+    "summary": "Defines six core consumer rights including right to safety, information, choice, and redressal. Consumers can raise disputes with the National Consumer Helpline (1915) or file formal complaints before the District Consumer Disputes Redressal Commission via e-Daakhil.",
+    "source_url": "https://www.indiacode.nic.in/",
+    "helpline": "National Consumer Helpline: 1915",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-cyber-04",
+    "category": "Cybercrime Awareness",
+    "title": "UPI Fraud, Identity Theft & Cyber Reporting",
+    "statute": "Information Technology Act, 2000",
+    "section": "Sections 66C & 66D",
+    "keywords": ["cyber", "fraud", "upi", "scam", "phishing", "1930", "hack", "identity", "bank", "online"],
+    "summary": "Sections 66C and 66D address identity theft and cheating by personation using computer resources. Financial cyber fraud should be reported immediately via Helpline 1930 and cybercrime.gov.in along with transaction IDs and bank notification.",
+    "source_url": "https://cybercrime.gov.in/",
+    "helpline": "National Cybercrime Helpline: 1930",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-women-05",
+    "category": "Women's Rights",
+    "title": "Workplace Sexual Harassment (POSH) & Domestic Violence Protections",
+    "statute": "Sexual Harassment of Women at Workplace (POSH) Act, 2013 & PWDVA, 2005",
+    "section": "POSH Sections 4 & 9; PWDVA Section 12",
+    "keywords": ["women", "woman", "harassment", "workplace", "posh", "domestic", "violence", "181", "internal committee"],
+    "summary": "Every employer with 10 or more workers must constitute an Internal Committee under the POSH Act. The Protection of Women from Domestic Violence Act, 2005 provides civil protection, residence, and monetary relief orders.",
+    "source_url": "https://www.indiacode.nic.in/",
+    "helpline": "Women Helpline: 181",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-tenancy-06",
+    "category": "Property & Tenancy",
+    "title": "Lease Notice Period, Security Deposit & Tenant Rights",
+    "statute": "Transfer of Property Act, 1882 & State Rent Control Laws",
+    "section": "Sections 106 & 108",
+    "keywords": ["rent", "tenant", "landlord", "deposit", "security", "evict", "lease", "agreement", "notice"],
+    "summary": "Governs lease termination notice periods and mutual rights/obligations of landlord and tenant. Security deposit deductions must align with the written agreement and documented property damage beyond normal wear and tear.",
+    "source_url": "https://www.indiacode.nic.in/",
+    "helpline": "NALSA Free Legal Aid: 15100",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-labour-07",
+    "category": "Labour Rights",
+    "title": "Unpaid Wages, Gratuity & Workplace Protections",
+    "statute": "Payment of Gratuity Act, 1972 & Indian Labour Laws",
+    "section": "Gratuity Act Section 4",
+    "keywords": ["labour", "salary", "wages", "unpaid", "gratuity", "pf", "epf", "termination", "employer", "employee"],
+    "summary": "Protects employees from unauthorized wage deductions and delayed salary payments, provides statutory social security (EPF/ESI where applicable), and entitles eligible employees with 5+ years of continuous service to gratuity.",
+    "source_url": "https://www.indiacode.nic.in/",
+    "helpline": "Labour Samadhan Portal: samadhan.labour.gov.in",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "id": "kb-legalaid-08",
+    "category": "Constitutional Rights",
+    "title": "Free Legal Aid & Constitutional Writ Jurisdiction",
+    "statute": "Constitution of India & Legal Services Authorities Act, 1987",
+    "section": "Article 39A, Article 226 & Section 12 LSA Act",
+    "keywords": ["legal aid", "nalsa", "free lawyer", "15100", "writ", "high court", "supreme court", "constitutional"],
+    "summary": "Article 39A mandates equal justice and free legal aid. Under Section 12 of the Legal Services Authorities Act, eligible citizens (including women, children, SC/ST members, and persons within income limits) can receive free legal representation via NALSA/SLSA/DLSA.",
+    "source_url": "https://nalsa.gov.in/",
+    "helpline": "NALSA Free Legal Aid: 15100",
+    "last_verified": "2026-01-15"
+  }
+]

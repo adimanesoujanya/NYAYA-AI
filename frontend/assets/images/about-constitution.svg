@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420" fill="none">
+  <defs>
+    <linearGradient id="docGrad" x1="90" y1="50" x2="450" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172A4D"/>
+      <stop offset="100%" stop-color="#0B162C"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7E08E"/>
+      <stop offset="100%" stop-color="#C89F2B"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="28" width="484" height="364" rx="22" fill="#0B162C" stroke="#243A63" stroke-width="1.5"/>
+  <rect x="84" y="64" width="254" height="292" rx="14" fill="url(#docGrad)" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="112" y="96" width="90" height="10" rx="5" fill="url(#goldLine)"/>
+  <rect x="112" y="124" width="194" height="7" rx="3.5" fill="#DCE4F2" fill-opacity="0.78"/>
+  <rect x="112" y="142" width="176" height="7" rx="3.5" fill="#9FB2D3" fill-opacity="0.5"/>
+  <rect x="112" y="160" width="188" height="7" rx="3.5" fill="#9FB2D3" fill-opacity="0.5"/>
+  <rect x="112" y="190" width="196" height="46" rx="8" fill="#D4AF37" fill-opacity="0.1" stroke="#D4AF37" stroke-opacity="0.45"/>
+  <rect x="126" y="205" width="142" height="6" rx="3" fill="#F7E08E"/>
+  <rect x="126" y="218" width="110" height="5" rx="2.5" fill="#DCE4F2" fill-opacity="0.65"/>
+  <rect x="112" y="256" width="180" height="7" rx="3.5" fill="#9FB2D3" fill-opacity="0.45"/>
+  <rect x="112" y="274" width="160" height="7" rx="3.5" fill="#9FB2D3" fill-opacity="0.45"/>
+  <rect x="112" y="292" width="132" height="7" rx="3.5" fill="#9FB2D3" fill-opacity="0.45"/>
+
+  <!-- Floating Emblem Panel -->
+  <rect x="284" y="128" width="176" height="184" rx="16" fill="#101F3B" stroke="#D4AF37" stroke-width="1.5"/>
+  <circle cx="372" cy="196" r="38" fill="#D4AF37" fill-opacity="0.12" stroke="#D4AF37" stroke-width="1.5"/>
+  <path d="M372 172V220M352 184H392M358 220H386" stroke="#F7E08E" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="352" cy="198" r="7" stroke="#F7E08E" stroke-width="1.8"/>
+  <circle cx="392" cy="198" r="7" stroke="#F7E08E" stroke-width="1.8"/>
+  <rect x="318" y="252" width="108" height="8" rx="4" fill="#F7E08E" fill-opacity="0.9"/>
+  <rect x="332" y="268" width="80" height="6" rx="3" fill="#9FB2D3" fill-opacity="0.6"/>
+</svg>

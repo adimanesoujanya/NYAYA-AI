@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYAYA AI | Know Your Rights. Understand the Law. Access Justice.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/nyaya-logo.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg sticky-top nyaya-navbar">
+    <div class="container">
+      <a class="navbar-brand nyaya-brand" href="index.html">
+        <img src="assets/icons/nyaya-logo.svg" alt="NYAYA AI Emblem" />
+        <div>
+          <span class="nyaya-brand-title">NYAYA AI</span>
+          <span class="nyaya-brand-sub">Indian Legal Tech</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="chatbot.html">AI Assistant</a></li>
+          <li class="nav-item"><a class="nav-link" href="document-analyzer.html">Document Analyzer</a></li>
+          <li class="nav-item"><a class="nav-link" href="legal-rights.html">Legal Rights</a></li>
+          <li class="nav-item"><a class="nav-link" href="complaint-generator.html">Complaints</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2" id="navAuthSlot">
+          <a href="login.html" class="btn btn-outline-gold btn-sm">Login</a>
+          <a href="register.html" class="btn btn-gold btn-sm">Register</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 reveal-fade">
+          <div class="section-badge">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span>AI-Powered Indian Legal Technology</span>
+          </div>
+          <h1 class="hero-title">
+            Empowering Citizens with <span class="text-gold">NYAYA AI</span>
+          </h1>
+          <p class="hero-tagline">
+            Know Your Rights. Understand the Law. Access Justice.
+          </p>
+          <p class="hero-description">
+            Navigate Indian laws with confidence. Ask legal questions in plain language, inspect complex legal agreements for hidden risks, explore constitutional &amp; statutory rights, and draft structured complaint letters in minutes.
+          </p>
+          <div class="d-flex flex-wrap gap-3 hero-actions">
+            <a href="dashboard.html" class="btn btn-gold btn-lg">
+              <i class="fa-solid fa-rocket"></i> Get Started
+            </a>
+            <a href="legal-rights.html" class="btn btn-outline-gold btn-lg">
+              <i class="fa-solid fa-book-open-reader"></i> Explore Legal Rights
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <strong>6 Core Domains</strong>
+              <span>Constitutional to Cyber Law</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>Plain English</strong>
+              <span>Clause-by-Clause Breakdown</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>Instant Drafts</strong>
+              <span>Structured Indian Complaints</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5 hero-visual-wrap reveal-fade">
+          <img src="assets/images/hero-justice.svg" alt="NYAYA AI Scales of Justice and Legal Intelligence Illustration" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Core Features Section -->
+  <section class="section-padding bg-navy-section" id="features">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge"><i class="fa-solid fa-layer-group"></i> Platform Modules</span>
+        <h2 class="section-title">Intelligent Legal Assistance Built for India</h2>
+        <p class="section-subtitle mx-auto">
+          Four integrated tools designed to simplify legal literacy, document review, and formal grievance drafting for everyday citizens.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="nyaya-card d-flex flex-column">
+            <div class="feature-icon-box"><i class="fa-solid fa-comments"></i></div>
+            <h3 class="h5 mb-2">AI Legal Assistant</h3>
+            <p class="text-light-muted small flex-grow-1">
+              Ask everyday legal queries and receive clear informational guidance backed by relevant Indian Acts and constitutional provisions.
+            </p>
+            <a href="chatbot.html" class="text-gold fw-semibold small mt-3 d-inline-flex align-items-center gap-2">
+              Open Assistant <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="nyaya-card d-flex flex-column">
+            <div class="feature-icon-box"><i class="fa-solid fa-file-shield"></i></div>
+            <h3 class="h5 mb-2">Smart Document Analysis</h3>
+            <p class="text-light-muted small flex-grow-1">
+              Upload rental agreements, employment contracts, or legal notices in PDF format to inspect key clauses and potential risk flags.
+            </p>
+            <a href="document-analyzer.html" class="text-gold fw-semibold small mt-3 d-inline-flex align-items-center gap-2">
+              Analyze PDF <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="nyaya-card d-flex flex-column">
+            <div class="feature-icon-box"><i class="fa-solid fa-landmark"></i></div>
+            <h3 class="h5 mb-2">Legal Rights Awareness</h3>
+            <p class="text-light-muted small flex-grow-1">
+              Explore structured guides on Fundamental, Women's, Consumer, Cybercrime, Labour, and Constitutional Rights in India.
+            </p>
+            <a href="legal-rights.html" class="text-gold fw-semibold small mt-3 d-inline-flex align-items-center gap-2">
+              Browse Rights <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="nyaya-card d-flex flex-column">
+            <div class="feature-icon-box"><i class="fa-solid fa-file-signature"></i></div>
+            <h3 class="h5 mb-2">Complaint Generator</h3>
+            <p class="text-light-muted small flex-grow-1">
+              Quickly compose formatted complaint drafts for consumer disputes, cyber fraud, workplace grievances, or police complaints.
+            </p>
+            <a href="complaint-generator.html" class="text-gold fw-semibold small mt-3 d-inline-flex align-items-center gap-2">
+              Draft Complaint <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About NYAYA AI Section -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center">
+          <img src="assets/images/about-constitution.svg" alt="Indian Legal Document Analysis Illustration" class="img-fluid rounded-4" />
+        </div>
+        <div class="col-lg-7">
+          <span class="section-badge"><i class="fa-solid fa-circle-info"></i> About NYAYA AI</span>
+          <h2 class="section-title">Bridging the Gap Between Legal Complexity and Citizen Awareness</h2>
+          <p class="text-light mb-3">
+            Many citizens hesitate to assert their statutory rights simply because legal statutes, contracts, and formal complaint formats are filled with intimidating jargon. <strong>NYAYA AI</strong> is designed as an accessible Indian legal-tech companion that translates complex legal frameworks into clear, actionable awareness.
+          </p>
+          <p class="text-light-muted mb-4">
+            Built with a clean modular architecture ready for Spring Boot and AI microservice integration, the platform demonstrates how modern technology can support legal literacy across India.
+          </p>
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                <div>
+                  <h4 class="h6 mb-1">Citation-Aware Guidance</h4>
+                  <p class="small text-light-muted mb-0">References Indian statutes like BNS, Consumer Protection Act 2019, and IT Act 2000.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-start gap-3">
+                <i class="fa-solid fa-circle-check text-gold mt-1"></i>
+                <div>
+                  <h4 class="h6 mb-1">Citizen-First Interface</h4>
+                  <p class="small text-light-muted mb-0">Clean dark-navy and gold interface optimized for mobile, tablet, and desktop.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="legal-disclaimer-banner">
+            <i class="fa-solid fa-shield-halved text-gold me-2"></i>
+            <strong>Academic &amp; Informational Notice:</strong> NYAYA AI provides legal information for awareness and educational demonstration only and is not a substitute for advice from a qualified lawyer.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section-padding bg-navy-section" id="how-it-works">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge"><i class="fa-solid fa-diagram-project"></i> Simple Workflow</span>
+        <h2 class="section-title">How NYAYA AI Works</h2>
+        <p class="section-subtitle mx-auto">
+          From initial question to structured legal awareness in four straightforward steps.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">01</span>
+            <h3 class="h5 mb-2">Choose Your Tool</h3>
+            <p class="small text-light-muted mb-0">
+              Select the AI Legal Assistant, upload a PDF contract, browse rights categories, or launch the complaint drafter.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">02</span>
+            <h3 class="h5 mb-2">Provide Context</h3>
+            <p class="small text-light-muted mb-0">
+              Enter your legal question, upload a document for clause inspection, or fill in incident details for a complaint.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">03</span>
+            <h3 class="h5 mb-2">Review Plain Insights</h3>
+            <p class="small text-light-muted mb-0">
+              Read plain-language summaries, highlighted risk clauses, and relevant Indian statutory citations.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">04</span>
+            <h3 class="h5 mb-2">Take Informed Action</h3>
+            <p class="small text-light-muted mb-0">
+              Download or copy your formatted complaint draft and consult a qualified advocate or official helpline when required.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="nyaya-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <a class="nyaya-brand mb-3" href="index.html">
+            <img src="assets/icons/nyaya-logo.svg" alt="NYAYA AI Emblem" />
+            <div>
+              <span class="nyaya-brand-title">NYAYA AI</span>
+              <span class="nyaya-brand-sub">Know Your Rights</span>
+            </div>
+          </a>
+          <p class="small text-light-muted mb-3">
+            An academic legal-technology platform designed to make Indian legal awareness, document review, and formal grievance drafting accessible to every citizen.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Platform</h4>
+          <ul class="footer-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="chatbot.html">AI Assistant</a></li>
+            <li><a href="document-analyzer.html">Document Analyzer</a></li>
+            <li><a href="legal-rights.html">Legal Rights</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="footer-heading">Account &amp; Tools</h4>
+          <ul class="footer-links">
+            <li><a href="complaint-generator.html">Complaint Generator</a></li>
+            <li><a href="profile.html">User Profile</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="footer-heading">Official Indian Helplines</h4>
+          <ul class="footer-links small text-light-muted">
+            <li><strong class="text-gold">1930</strong> — National Cybercrime Helpline</li>
+            <li><strong class="text-gold">181</strong> — Women Helpline (24x7)</li>
+            <li><strong class="text-gold">1915</strong> — National Consumer Helpline</li>
+            <li><strong class="text-gold">15100</strong> — NALSA Free Legal Aid</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-4">
+        <div class="legal-disclaimer-banner mb-3">
+          <i class="fa-solid fa-triangle-exclamation text-gold me-2"></i>
+          <strong>Disclaimer:</strong> NYAYA AI provides legal information for awareness and educational purposes only and is not a substitute for professional advice from a qualified advocate or lawyer.
+        </div>
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-light-muted gap-2">
+          <span>&copy; 2026 NYAYA AI — Final-Year Academic Project. All rights reserved.</span>
+          <span>Know Your Rights. Understand the Law. Access Justice.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
